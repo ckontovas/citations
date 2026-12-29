@@ -3,8 +3,9 @@
     "title": "Speed models for energy-efficient maritime transportation: A taxonomy and survey",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:ULOm3_A8WrAC",
     "authors": "HN Psaraftis, CA Kontovas",
-    "year": "2013",
-    "total_citations": 720,
+    "journal": "Transportation Research Part C: Emerging Technologies 26, 331-351, 2013",
+    "year": 2013,
+    "total_citations": 749,
     "id": "FT7RajQAAAAJ:ULOm3_A8WrAC",
     "annual_citations": [
       {
@@ -37,7 +38,7 @@
       },
       {
         "year": 2020,
-        "citations": 61
+        "citations": 62
       },
       {
         "year": 2021,
@@ -49,7 +50,7 @@
       },
       {
         "year": 2023,
-        "citations": 68
+        "citations": 70
       },
       {
         "year": 2024,
@@ -61,17 +62,19 @@
       },
       {
         "year": 2026,
-        "citations": 89
+        "citations": 109
       }
     ],
-    "collected_at": "2026-11-28T19:24:58.306Z"
+    "collected_at": "2026-12-29T20:48:46.118Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Dynamic vehicle routing problems: Three decades and counting",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:QoJ_w57xiyAC",
     "authors": "HN Psaraftis, M Wen, CA Kontovas",
-    "year": "2016",
-    "total_citations": 670,
+    "journal": "Networks 67 (1), 3-31, 2016",
+    "year": 2016,
+    "total_citations": 692,
     "id": "FT7RajQAAAAJ:QoJ_w57xiyAC",
     "annual_citations": [
       {
@@ -112,60 +115,27 @@
       },
       {
         "year": 2024,
-        "citations": 80
+        "citations": 82
       },
       {
         "year": 2025,
-        "citations": 55
+        "citations": 58
       },
       {
         "year": 2026,
-        "citations": 96
+        "citations": 111
       }
     ],
-    "collected_at": "2026-11-28T19:25:08.461Z"
-  },
-  {
-    "title": "Risk assessment of the operations of maritime autonomous surface ships",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:mel-f30kHHgC",
-    "authors": "CH Chang, C Kontovas, Q Yu, Z Yang",
-    "year": "2021",
-    "total_citations": 436,
-    "id": "FT7RajQAAAAJ:mel-f30kHHgC",
-    "annual_citations": [
-      {
-        "year": 2021,
-        "citations": 14
-      },
-      {
-        "year": 2022,
-        "citations": 49
-      },
-      {
-        "year": 2023,
-        "citations": 67
-      },
-      {
-        "year": 2024,
-        "citations": 106
-      },
-      {
-        "year": 2025,
-        "citations": 103
-      },
-      {
-        "year": 2026,
-        "citations": 91
-      }
-    ],
-    "collected_at": "2026-11-28T19:25:18.670Z"
+    "collected_at": "2026-12-29T20:48:56.466Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Ship speed optimization: Concepts, models and combined speed-routing scenarios",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:ruyezt5ZtCIC",
     "authors": "HN Psaraftis, CA Kontovas",
-    "year": "2014",
-    "total_citations": 434,
+    "journal": "Transportation Research Part C: Emerging Technologies 44, 52-69, 2014",
+    "year": 2014,
+    "total_citations": 445,
     "id": "FT7RajQAAAAJ:ruyezt5ZtCIC",
     "annual_citations": [
       {
@@ -194,7 +164,7 @@
       },
       {
         "year": 2020,
-        "citations": 27
+        "citations": 28
       },
       {
         "year": 2021,
@@ -210,25 +180,64 @@
       },
       {
         "year": 2024,
-        "citations": 35
+        "citations": 36
       },
       {
         "year": 2025,
-        "citations": 46
+        "citations": 44
       },
       {
         "year": 2026,
-        "citations": 43
+        "citations": 51
       }
     ],
-    "collected_at": "2026-11-28T19:25:28.829Z"
+    "collected_at": "2026-12-29T20:49:06.708Z",
+    "source": "scholar_histogram"
+  },
+  {
+    "title": "Risk assessment of the operations of maritime autonomous surface ships",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:mel-f30kHHgC",
+    "authors": "CH Chang, C Kontovas, Q Yu, Z Yang",
+    "journal": "Reliability Engineering & System Safety 207, 107324, 2021",
+    "year": 2021,
+    "total_citations": 441,
+    "id": "FT7RajQAAAAJ:mel-f30kHHgC",
+    "annual_citations": [
+      {
+        "year": 2021,
+        "citations": 14
+      },
+      {
+        "year": 2022,
+        "citations": 48
+      },
+      {
+        "year": 2023,
+        "citations": 67
+      },
+      {
+        "year": 2024,
+        "citations": 107
+      },
+      {
+        "year": 2025,
+        "citations": 97
+      },
+      {
+        "year": 2026,
+        "citations": 95
+      }
+    ],
+    "collected_at": "2026-12-29T20:49:16.949Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Balancing the economic and environmental performance of maritime transportation",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:u-x6o8ySG0sC",
     "authors": "HN Psaraftis, CA Kontovas",
-    "year": "2010",
-    "total_citations": 421,
+    "journal": "Transportation Research Part D: Transport and Environment 15 (8), 458-462, 2010",
+    "year": 2010,
+    "total_citations": 425,
     "id": "FT7RajQAAAAJ:u-x6o8ySG0sC",
     "annual_citations": [
       {
@@ -293,21 +302,23 @@
       },
       {
         "year": 2025,
-        "citations": 21
+        "citations": 22
       },
       {
         "year": 2026,
-        "citations": 25
+        "citations": 28
       }
     ],
-    "collected_at": "2026-11-28T19:25:39.143Z"
+    "collected_at": "2026-12-29T20:49:27.268Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "CO 2 emission statistics for the world commercial fleet",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:u5HHmVD_uO8C",
     "authors": "HN Psaraftis, CA Kontovas",
-    "year": "2009",
-    "total_citations": 300,
+    "journal": "WMU Journal of Maritime affairs 8 (1), 1-25, 2009",
+    "year": 2009,
+    "total_citations": 303,
     "id": "FT7RajQAAAAJ:u5HHmVD_uO8C",
     "annual_citations": [
       {
@@ -340,7 +351,7 @@
       },
       {
         "year": 2016,
-        "citations": 26
+        "citations": 27
       },
       {
         "year": 2017,
@@ -348,7 +359,7 @@
       },
       {
         "year": 2018,
-        "citations": 21
+        "citations": 20
       },
       {
         "year": 2019,
@@ -380,17 +391,19 @@
       },
       {
         "year": 2026,
-        "citations": 6
+        "citations": 8
       }
     ],
-    "collected_at": "2026-11-28T19:25:49.393Z"
+    "collected_at": "2026-12-29T20:49:37.540Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "The multi-port berth allocation problem with speed optimization and emission considerations",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:4hFrxpcac9AC",
     "authors": "G Venturini, Ç Iris, CA Kontovas, A Larsen",
-    "year": "2017",
-    "total_citations": 267,
+    "journal": "Transportation Research Part D: Transport and Environment 54, 142-159, 2017",
+    "year": 2017,
+    "total_citations": 272,
     "id": "FT7RajQAAAAJ:4hFrxpcac9AC",
     "annual_citations": [
       {
@@ -431,17 +444,19 @@
       },
       {
         "year": 2026,
-        "citations": 22
+        "citations": 23
       }
     ],
-    "collected_at": "2026-11-28T19:25:59.567Z"
+    "collected_at": "2026-12-29T20:49:47.777Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Reduction of emissions along the maritime intermodal container chain: operational models and policies",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:Se3iqnhoufwC",
     "authors": "C Kontovas, HN Psaraftis",
-    "year": "2011",
-    "total_citations": 209,
+    "journal": "Maritime Policy & Management 38 (4), 451-469, 2011",
+    "year": 2011,
+    "total_citations": 212,
     "id": "FT7RajQAAAAJ:Se3iqnhoufwC",
     "annual_citations": [
       {
@@ -502,7 +517,7 @@
       },
       {
         "year": 2024,
-        "citations": 8
+        "citations": 9
       },
       {
         "year": 2025,
@@ -510,17 +525,19 @@
       },
       {
         "year": 2026,
-        "citations": 14
+        "citations": 15
       }
     ],
-    "collected_at": "2026-11-28T19:26:10.814Z"
+    "collected_at": "2026-12-29T20:49:58.003Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "An empirical analysis of IOPCF oil spill cost data",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:W7OEmFMy1HYC",
     "authors": "CA Kontovas, HN Psaraftis, NP Ventikos",
-    "year": "2010",
-    "total_citations": 195,
+    "journal": "Marine pollution bulletin 60 (9), 1455-1466, 2010",
+    "year": 2010,
+    "total_citations": 197,
     "id": "FT7RajQAAAAJ:W7OEmFMy1HYC",
     "annual_citations": [
       {
@@ -569,7 +586,7 @@
       },
       {
         "year": 2021,
-        "citations": 8
+        "citations": 9
       },
       {
         "year": 2022,
@@ -589,68 +606,19 @@
       },
       {
         "year": 2026,
-        "citations": 11
+        "citations": 12
       }
     ],
-    "collected_at": "2026-11-28T19:26:21.771Z"
-  },
-  {
-    "title": "A multiple ship routing and speed optimization problem under time, cost and environmental objectives",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:HtEfBTGE9r8C",
-    "authors": "M Wen, D Pacino, CA Kontovas, HN Psaraftis",
-    "year": "2017",
-    "total_citations": 191,
-    "id": "FT7RajQAAAAJ:HtEfBTGE9r8C",
-    "annual_citations": [
-      {
-        "year": 2017,
-        "citations": 1
-      },
-      {
-        "year": 2018,
-        "citations": 9
-      },
-      {
-        "year": 2019,
-        "citations": 16
-      },
-      {
-        "year": 2020,
-        "citations": 22
-      },
-      {
-        "year": 2021,
-        "citations": 33
-      },
-      {
-        "year": 2022,
-        "citations": 23
-      },
-      {
-        "year": 2023,
-        "citations": 27
-      },
-      {
-        "year": 2024,
-        "citations": 20
-      },
-      {
-        "year": 2025,
-        "citations": 24
-      },
-      {
-        "year": 2026,
-        "citations": 16
-      }
-    ],
-    "collected_at": "2026-11-28T19:26:32.745Z"
+    "collected_at": "2026-12-29T20:50:08.252Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Decarbonization of maritime transport: Is there light at the end of the tunnel?",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:Vr2j17o0sqMC",
     "authors": "HN Psaraftis, CA Kontovas",
-    "year": "2020",
-    "total_citations": 188,
+    "journal": "Sustainability 13 (1), 237, 2020",
+    "year": 2020,
+    "total_citations": 195,
     "id": "FT7RajQAAAAJ:Vr2j17o0sqMC",
     "annual_citations": [
       {
@@ -675,17 +643,72 @@
       },
       {
         "year": 2026,
-        "citations": 53
+        "citations": 60
       }
     ],
-    "collected_at": "2026-11-28T19:26:42.945Z"
+    "collected_at": "2026-12-29T20:50:18.491Z",
+    "source": "scholar_histogram"
+  },
+  {
+    "title": "A multiple ship routing and speed optimization problem under time, cost and environmental objectives",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:HtEfBTGE9r8C",
+    "authors": "M Wen, D Pacino, CA Kontovas, HN Psaraftis",
+    "journal": "Transportation Research Part D: Transport and Environment 52, 303-321, 2017",
+    "year": 2017,
+    "total_citations": 193,
+    "id": "FT7RajQAAAAJ:HtEfBTGE9r8C",
+    "annual_citations": [
+      {
+        "year": 2017,
+        "citations": 1
+      },
+      {
+        "year": 2018,
+        "citations": 9
+      },
+      {
+        "year": 2019,
+        "citations": 16
+      },
+      {
+        "year": 2020,
+        "citations": 22
+      },
+      {
+        "year": 2021,
+        "citations": 33
+      },
+      {
+        "year": 2022,
+        "citations": 25
+      },
+      {
+        "year": 2023,
+        "citations": 27
+      },
+      {
+        "year": 2024,
+        "citations": 20
+      },
+      {
+        "year": 2025,
+        "citations": 23
+      },
+      {
+        "year": 2026,
+        "citations": 17
+      }
+    ],
+    "collected_at": "2026-12-29T20:50:28.725Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Formal safety assessment: a critical review",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:qjMakFHDy7sC",
     "authors": "CA Kontovas, HN Psaraftis",
-    "year": "2009",
-    "total_citations": 161,
+    "journal": "Marine Technology 46 (1), 45-59, 2009",
+    "year": 2009,
+    "total_citations": 163,
     "id": "FT7RajQAAAAJ:qjMakFHDy7sC",
     "annual_citations": [
       {
@@ -734,11 +757,11 @@
       },
       {
         "year": 2020,
-        "citations": 17
+        "citations": 18
       },
       {
         "year": 2021,
-        "citations": 13
+        "citations": 12
       },
       {
         "year": 2022,
@@ -758,17 +781,19 @@
       },
       {
         "year": 2026,
-        "citations": 5
+        "citations": 7
       }
     ],
-    "collected_at": "2026-11-28T19:26:53.113Z"
+    "collected_at": "2026-12-29T20:50:38.935Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "The green ship routing and scheduling problem (GSRSP): A conceptual approach",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:edDO8Oi4QzsC",
     "authors": "CA Kontovas",
-    "year": "2014",
-    "total_citations": 154,
+    "journal": "Transportation Research Part D: Transport and Environment 31, 61-69, 2014",
+    "year": 2014,
+    "total_citations": 156,
     "id": "FT7RajQAAAAJ:edDO8Oi4QzsC",
     "annual_citations": [
       {
@@ -789,7 +814,7 @@
       },
       {
         "year": 2018,
-        "citations": 15
+        "citations": 16
       },
       {
         "year": 2019,
@@ -817,21 +842,23 @@
       },
       {
         "year": 2025,
-        "citations": 13
+        "citations": 12
       },
       {
         "year": 2026,
-        "citations": 14
+        "citations": 15
       }
     ],
-    "collected_at": "2026-11-28T19:27:03.274Z"
+    "collected_at": "2026-12-29T20:50:49.213Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "A BN driven FMEA approach to assess maritime cybersecurity risks",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:QsKbpXNoaWkC",
     "authors": "C Park, C Kontovas, Z Yang, CH Chang",
-    "year": "2023",
-    "total_citations": 129,
+    "journal": "Ocean & Coastal Management 235, 106480, 2023",
+    "year": 2023,
+    "total_citations": 132,
     "id": "FT7RajQAAAAJ:QsKbpXNoaWkC",
     "annual_citations": [
       {
@@ -844,21 +871,23 @@
       },
       {
         "year": 2025,
-        "citations": 35
+        "citations": 34
       },
       {
         "year": 2026,
-        "citations": 32
+        "citations": 35
       }
     ],
-    "collected_at": "2026-11-28T19:27:13.464Z"
+    "collected_at": "2026-12-29T20:51:04.472Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Maritime cybersecurity: are onboard systems ready?",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:PQEM9vzQD9gC",
     "authors": "K Kanwal, W Shi, C Kontovas, Z Yang, CH Chang",
-    "year": "2024",
-    "total_citations": 101,
+    "journal": "Maritime Policy & Management 51 (3), 484-502, 2024",
+    "year": 2024,
+    "total_citations": 106,
     "id": "FT7RajQAAAAJ:PQEM9vzQD9gC",
     "annual_citations": [
       {
@@ -875,17 +904,19 @@
       },
       {
         "year": 2026,
-        "citations": 27
+        "citations": 31
       }
     ],
-    "collected_at": "2026-11-28T19:27:23.689Z"
+    "collected_at": "2026-12-29T20:51:28.064Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Modified FMEA hazard identification for cross-country petroleum pipeline using Fuzzy Rule Base and approximate reasoning",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:hGdtkIFZdKAC",
     "authors": "S Hassan, J Wang, C Kontovas, M Bashir",
-    "year": "2022",
-    "total_citations": 96,
+    "journal": "Journal of Loss Prevention in the Process Industries 74, 104616, 2022",
+    "year": 2022,
+    "total_citations": 97,
     "id": "FT7RajQAAAAJ:hGdtkIFZdKAC",
     "annual_citations": [
       {
@@ -909,14 +940,41 @@
         "citations": 11
       }
     ],
-    "collected_at": "2026-11-28T19:27:33.855Z"
+    "collected_at": "2026-12-29T20:51:38.309Z",
+    "source": "scholar_histogram"
+  },
+  {
+    "title": "COLREG and MASS: Analytical review to identify research trends and gaps in the Development of Autonomous Collision Avoidance",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:FsLZdJ3BAzkC",
+    "authors": "CH Chang, IB Wijeratne, C Kontovas, Z Yang",
+    "journal": "Ocean Engineering 302, 117652, 2024",
+    "year": 2024,
+    "total_citations": 91,
+    "id": "FT7RajQAAAAJ:FsLZdJ3BAzkC",
+    "annual_citations": [
+      {
+        "year": 2024,
+        "citations": 13
+      },
+      {
+        "year": 2025,
+        "citations": 26
+      },
+      {
+        "year": 2026,
+        "citations": 46
+      }
+    ],
+    "collected_at": "2026-12-29T20:51:48.606Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Influence and transparency at the IMO: the name of the game: HN Psaraftis, CA Kontovas",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:Ehil0879vHcC",
     "authors": "HN Psaraftis, CA Kontovas",
-    "year": "2020",
-    "total_citations": 87,
+    "journal": "Maritime Economics & Logistics 22 (2), 151-172, 2020",
+    "year": 2020,
+    "total_citations": 90,
     "id": "FT7RajQAAAAJ:Ehil0879vHcC",
     "annual_citations": [
       {
@@ -945,10 +1003,32 @@
       },
       {
         "year": 2026,
-        "citations": 5
+        "citations": 8
       }
     ],
-    "collected_at": "2026-11-28T19:27:44.015Z"
+    "collected_at": "2026-12-29T20:51:58.824Z",
+    "source": "scholar_histogram"
+  },
+  {
+    "title": "Skills and competencies for operating maritime autonomous surface ships (MASS): a systematic review and bibliometric analysis",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:yeL6HyUMUGUC",
+    "authors": "M Belabyad, C Kontovas, R Pyne, CH Chang",
+    "journal": "Maritime Policy & Management 53 (1), 1-26, 2026",
+    "year": 2026,
+    "total_citations": 88,
+    "id": "FT7RajQAAAAJ:yeL6HyUMUGUC",
+    "annual_citations": [
+      {
+        "year": 2025,
+        "citations": 22
+      },
+      {
+        "year": 2026,
+        "citations": 62
+      }
+    ],
+    "collected_at": "2026-12-29T20:52:09.701Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Speed reduction as an emissions reduction measure for fast ships",
@@ -1034,30 +1114,12 @@
     "collected_at": "2026-11-28T19:27:54.929Z"
   },
   {
-    "title": "Skills and competencies for operating maritime autonomous surface ships (MASS): a systematic review and bibliometric analysis",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:yeL6HyUMUGUC",
-    "authors": "M Belabyad, C Kontovas, R Pyne, CH Chang",
-    "year": "2026",
-    "total_citations": 86,
-    "id": "FT7RajQAAAAJ:yeL6HyUMUGUC",
-    "annual_citations": [
-      {
-        "year": 2025,
-        "citations": 22
-      },
-      {
-        "year": 2026,
-        "citations": 61
-      }
-    ],
-    "collected_at": "2026-11-28T19:28:05.789Z"
-  },
-  {
     "title": "An assessment of causes and failure likelihood of cross-country pipelines under uncertainty using bayesian networks",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&citation_for_view=FT7RajQAAAAJ:BmWJbWwHJAwC",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:BmWJbWwHJAwC",
     "authors": "S Hassan, J Wang, C Kontovas, M Bashir",
-    "year": "2022",
-    "total_citations": 85,
+    "journal": "Reliability Engineering & System Safety 218, 108171, 2022",
+    "year": 2022,
+    "total_citations": 86,
     "id": "FT7RajQAAAAJ:BmWJbWwHJAwC",
     "annual_citations": [
       {
@@ -1074,44 +1136,23 @@
       },
       {
         "year": 2025,
-        "citations": 24
+        "citations": 22
       },
       {
         "year": 2026,
-        "citations": 12
+        "citations": 14
       }
     ],
-    "collected_at": "2026-11-28T19:28:16.815Z"
-  },
-  {
-    "title": "COLREG and MASS: Analytical review to identify research trends and gaps in the Development of Autonomous Collision Avoidance",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:FsLZdJ3BAzkC",
-    "authors": "CH Chang, IB Wijeratne, C Kontovas, Z Yang",
-    "year": "2024",
-    "total_citations": 84,
-    "id": "FT7RajQAAAAJ:FsLZdJ3BAzkC",
-    "annual_citations": [
-      {
-        "year": 2024,
-        "citations": 13
-      },
-      {
-        "year": 2025,
-        "citations": 27
-      },
-      {
-        "year": 2026,
-        "citations": 41
-      }
-    ],
-    "collected_at": "2026-11-28T19:28:27.705Z"
+    "collected_at": "2026-12-29T20:52:28.644Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Integration of air quality and climate change policies in shipping: The case of sulphur emissions regulation",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:nZcligLrVowC",
     "authors": "CA Kontovas",
-    "year": "2020",
-    "total_citations": 73,
+    "journal": "Marine Policy 113, 103815, 2020",
+    "year": 2020,
+    "total_citations": 75,
     "id": "FT7RajQAAAAJ:nZcligLrVowC",
     "annual_citations": [
       {
@@ -1140,10 +1181,11 @@
       },
       {
         "year": 2026,
-        "citations": 7
+        "citations": 8
       }
     ],
-    "collected_at": "2026-11-28T19:28:38.868Z"
+    "collected_at": "2026-12-29T20:52:38.861Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Evaluating cybersecurity risks in the maritime industry: a literature review",
@@ -1185,11 +1227,62 @@
     "collected_at": "2026-11-28T19:28:49.114Z"
   },
   {
+    "title": "Resilience analysis of seaports: a critical review of development and research directions",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:TesyEGJKHF4C",
+    "authors": "M Mohsendokht, C Kontovas, CH Chang, Z Qu, H Li, Z Yang",
+    "journal": "Maritime Policy & Management 53 (2), 227-262, 2026",
+    "year": 2026,
+    "total_citations": 63,
+    "id": "FT7RajQAAAAJ:TesyEGJKHF4C",
+    "annual_citations": [
+      {
+        "year": 2025,
+        "citations": 9
+      },
+      {
+        "year": 2026,
+        "citations": 50
+      }
+    ],
+    "collected_at": "2026-12-29T20:52:49.119Z",
+    "source": "scholar_histogram"
+  },
+  {
+    "title": "Decoding dependencies among the risk factors influencing maritime cybersecurity: Lessons learned from historical incidents in the past two decades",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:tz746QTLzJkC",
+    "authors": "M Mohsendokht, H Li, C Kontovas, CH Chang, Z Qu, Z Yang",
+    "journal": "Ocean Engineering 312, 119078, 2024",
+    "year": 2024,
+    "total_citations": 59,
+    "id": "FT7RajQAAAAJ:tz746QTLzJkC",
+    "annual_citations": [
+      {
+        "year": 2023,
+        "citations": 1
+      },
+      {
+        "year": 2024,
+        "citations": 2
+      },
+      {
+        "year": 2025,
+        "citations": 19
+      },
+      {
+        "year": 2026,
+        "citations": 33
+      }
+    ],
+    "collected_at": "2026-12-29T20:52:59.364Z",
+    "source": "scholar_histogram"
+  },
+  {
     "title": "Ship emissions: Logistics and other tradeoffs",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:Tyk-4Ss8FVUC",
     "authors": "HN Psaraftis, CA Kontovas",
-    "year": "2009",
-    "total_citations": 56,
+    "journal": "10th Int. Marine Design Conference (IMDC 2009), Trondheim, Norway, 26-29, 2009",
+    "year": 2009,
+    "total_citations": 57,
     "id": "FT7RajQAAAAJ:Tyk-4Ss8FVUC",
     "annual_citations": [
       {
@@ -1238,7 +1331,7 @@
       },
       {
         "year": 2020,
-        "citations": 2
+        "citations": 3
       },
       {
         "year": 2021,
@@ -1261,53 +1354,8 @@
         "citations": 1
       }
     ],
-    "collected_at": "2026-11-28T19:34:32.766Z"
-  },
-  {
-    "title": "Decoding dependencies among the risk factors influencing maritime cybersecurity: Lessons learned from historical incidents in the past two decades",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:tz746QTLzJkC",
-    "authors": "M Mohsendokht, H Li, C Kontovas, CH Chang, Z Qu, Z Yang",
-    "year": "2024",
-    "total_citations": 55,
-    "id": "FT7RajQAAAAJ:tz746QTLzJkC",
-    "annual_citations": [
-      {
-        "year": 2023,
-        "citations": 1
-      },
-      {
-        "year": 2024,
-        "citations": 2
-      },
-      {
-        "year": 2025,
-        "citations": 21
-      },
-      {
-        "year": 2026,
-        "citations": 28
-      }
-    ],
-    "collected_at": "2026-11-28T19:34:42.998Z"
-  },
-  {
-    "title": "Resilience analysis of seaports: a critical review of development and research directions",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:TesyEGJKHF4C",
-    "authors": "M Mohsendokht, C Kontovas, CH Chang, Z Qu, H Li, Z Yang",
-    "year": "2026",
-    "total_citations": 54,
-    "id": "FT7RajQAAAAJ:TesyEGJKHF4C",
-    "annual_citations": [
-      {
-        "year": 2025,
-        "citations": 9
-      },
-      {
-        "year": 2026,
-        "citations": 43
-      }
-    ],
-    "collected_at": "2026-11-28T19:34:53.243Z"
+    "collected_at": "2026-12-29T20:53:09.600Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Formal Safety Assessment: Critical Review and Future Role",
@@ -1393,6 +1441,27 @@
     "collected_at": "2026-11-28T19:35:03.484Z"
   },
   {
+    "title": "The human element in autonomous shipping: A study on skills and competency requirements",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:H7nrzBkawXsC",
+    "authors": "M Belabyad, C Kontovas, R Pyne, W Shi, N Li, P Szwed, CH Chang",
+    "journal": "WMU Journal of Maritime Affairs 24 (4), 575-605, 2025",
+    "year": 2025,
+    "total_citations": 45,
+    "id": "FT7RajQAAAAJ:H7nrzBkawXsC",
+    "annual_citations": [
+      {
+        "year": 2025,
+        "citations": 11
+      },
+      {
+        "year": 2026,
+        "citations": 29
+      }
+    ],
+    "collected_at": "2026-12-29T20:53:19.851Z",
+    "source": "scholar_histogram"
+  },
+  {
     "title": "Slow steaming in maritime transportation: Fundamentals, trade-offs, and decision models",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:ClCfbGk0d_YC",
     "authors": "HN Psaraftis, CA Kontovas",
@@ -1446,25 +1515,6 @@
       }
     ],
     "collected_at": "2026-11-28T19:35:13.666Z"
-  },
-  {
-    "title": "The human element in autonomous shipping: A study on skills and competency requirements",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:H7nrzBkawXsC",
-    "authors": "M Belabyad, C Kontovas, R Pyne, W Shi, N Li, P Szwed, CH Chang",
-    "year": "2025",
-    "total_citations": 43,
-    "id": "FT7RajQAAAAJ:H7nrzBkawXsC",
-    "annual_citations": [
-      {
-        "year": 2025,
-        "citations": 11
-      },
-      {
-        "year": 2026,
-        "citations": 27
-      }
-    ],
-    "collected_at": "2026-11-28T19:35:23.838Z"
   },
   {
     "title": "Green maritime transportation: Speed and route optimization",
@@ -1589,6 +1639,35 @@
     "collected_at": "2026-11-28T19:35:44.262Z"
   },
   {
+    "title": "Fostering innovation in the blue economy within the United Kingdom (UK): A stakeholders’ perspective",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:YTuZlYwrTOUC",
+    "authors": "C Kontovas, AA Bras, CH Chang, A Romano, MCP Poo, J Wang, ...",
+    "journal": "Ocean & Coastal Management 224, 106143, 2022",
+    "year": 2022,
+    "total_citations": 42,
+    "id": "FT7RajQAAAAJ:YTuZlYwrTOUC",
+    "annual_citations": [
+      {
+        "year": 2023,
+        "citations": 7
+      },
+      {
+        "year": 2024,
+        "citations": 8
+      },
+      {
+        "year": 2025,
+        "citations": 13
+      },
+      {
+        "year": 2026,
+        "citations": 14
+      }
+    ],
+    "collected_at": "2026-12-29T20:53:30.243Z",
+    "source": "scholar_histogram"
+  },
+  {
     "title": "Ship Emissions Study",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:IjCSPb-OGe4C",
     "authors": "HN Psaraftis, CA Kontovas",
@@ -1656,31 +1735,70 @@
     "collected_at": "2026-11-28T19:35:54.429Z"
   },
   {
-    "title": "Fostering innovation in the blue economy within the United Kingdom (UK): A stakeholders’ perspective",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:YTuZlYwrTOUC",
-    "authors": "C Kontovas, AA Bras, CH Chang, A Romano, MCP Poo, J Wang, ...",
-    "year": "2022",
+    "title": "Enhancing maritime transportation security: A data‐driven Bayesian network analysis of terrorist attack risks",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:9NZAP19TdFAC",
+    "authors": "M Mohsendokht, H Li, C Kontovas, CH Chang, Z Qu, Z Yang",
+    "journal": "Risk analysis 45 (2), 283-306, 2025",
+    "year": 2025,
     "total_citations": 40,
-    "id": "FT7RajQAAAAJ:YTuZlYwrTOUC",
+    "id": "FT7RajQAAAAJ:9NZAP19TdFAC",
     "annual_citations": [
       {
-        "year": 2023,
-        "citations": 7
-      },
-      {
         "year": 2024,
-        "citations": 8
+        "citations": 3
       },
       {
         "year": 2025,
-        "citations": 14
+        "citations": 13
       },
       {
         "year": 2026,
-        "citations": 11
+        "citations": 23
       }
     ],
-    "collected_at": "2026-11-28T19:36:04.701Z"
+    "collected_at": "2026-12-29T20:53:40.523Z",
+    "source": "scholar_histogram"
+  },
+  {
+    "title": "A decision-making framework to reduce the risk of collisions between ships and whales",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:a3BOlSfXSfwC",
+    "authors": "M Sèbe, AK Christos, L Pendleton",
+    "journal": "Marine Policy 109, 103697, 2019",
+    "year": 2019,
+    "total_citations": 39,
+    "id": "FT7RajQAAAAJ:a3BOlSfXSfwC",
+    "annual_citations": [
+      {
+        "year": 2020,
+        "citations": 5
+      },
+      {
+        "year": 2021,
+        "citations": 6
+      },
+      {
+        "year": 2022,
+        "citations": 8
+      },
+      {
+        "year": 2023,
+        "citations": 6
+      },
+      {
+        "year": 2024,
+        "citations": 4
+      },
+      {
+        "year": 2025,
+        "citations": 5
+      },
+      {
+        "year": 2026,
+        "citations": 3
+      }
+    ],
+    "collected_at": "2026-12-29T20:54:06.218Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Transportation emissions: Some basics",
@@ -1813,73 +1931,12 @@
     "collected_at": "2026-11-28T19:36:26.838Z"
   },
   {
-    "title": "A decision-making framework to reduce the risk of collisions between ships and whales",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:a3BOlSfXSfwC",
-    "authors": "M Sèbe, AK Christos, L Pendleton",
-    "year": "2019",
-    "total_citations": 38,
-    "id": "FT7RajQAAAAJ:a3BOlSfXSfwC",
-    "annual_citations": [
-      {
-        "year": 2020,
-        "citations": 5
-      },
-      {
-        "year": 2021,
-        "citations": 7
-      },
-      {
-        "year": 2022,
-        "citations": 7
-      },
-      {
-        "year": 2023,
-        "citations": 6
-      },
-      {
-        "year": 2024,
-        "citations": 4
-      },
-      {
-        "year": 2025,
-        "citations": 5
-      },
-      {
-        "year": 2026,
-        "citations": 2
-      }
-    ],
-    "collected_at": "2026-11-28T19:36:37.724Z"
-  },
-  {
-    "title": "Enhancing maritime transportation security: A data‐driven Bayesian network analysis of terrorist attack risks",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:9NZAP19TdFAC",
-    "authors": "M Mohsendokht, H Li, C Kontovas, CH Chang, Z Qu, Z Yang",
-    "year": "2025",
-    "total_citations": 37,
-    "id": "FT7RajQAAAAJ:9NZAP19TdFAC",
-    "annual_citations": [
-      {
-        "year": 2024,
-        "citations": 3
-      },
-      {
-        "year": 2025,
-        "citations": 13
-      },
-      {
-        "year": 2026,
-        "citations": 21
-      }
-    ],
-    "collected_at": "2026-11-28T19:36:49.775Z"
-  },
-  {
     "title": "Perspectives on shipping emissions and their impacts on the surface ocean and lower atmosphere: An environmental-social-economic dimension",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:EaFouW7jFu4C",
     "authors": "Z Shi, S Endres, A Rutgersson, S Al-Hajjaji, S Brynolf, D Booge, ...",
-    "year": "2023",
-    "total_citations": 32,
+    "journal": "Elem Sci Anth 11 (1), 00052, 2023",
+    "year": 2023,
+    "total_citations": 34,
     "id": "FT7RajQAAAAJ:EaFouW7jFu4C",
     "annual_citations": [
       {
@@ -1892,14 +1949,15 @@
       },
       {
         "year": 2025,
-        "citations": 13
+        "citations": 12
       },
       {
         "year": 2026,
-        "citations": 14
+        "citations": 17
       }
     ],
-    "collected_at": "2026-11-28T19:37:00.751Z"
+    "collected_at": "2026-12-29T20:55:14.328Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Marine environment risk assessment: A survey on the disutility cost of oil spills",
@@ -1980,8 +2038,9 @@
     "title": "Cybersecurity in the maritime industry: A literature review",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:KS-xo-ZNxMsC",
     "authors": "C Park, W Shi, W Zhang, C Kontovas, CH Chang",
-    "year": "2019",
-    "total_citations": 27,
+    "journal": "20th Commemorative annual general assembly, AGA 2019-proceedings of the …, 2019",
+    "year": 2019,
+    "total_citations": 28,
     "id": "FT7RajQAAAAJ:KS-xo-ZNxMsC",
     "annual_citations": [
       {
@@ -2006,17 +2065,19 @@
       },
       {
         "year": 2026,
-        "citations": 3
+        "citations": 4
       }
     ],
-    "collected_at": "2026-11-28T19:37:22.668Z"
+    "collected_at": "2026-12-29T21:03:11.679Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Systemic risk analysis of complex socio-technical systems from the safety-II perspective",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:VRfTbSk87rEC",
     "authors": "M Mohsendokht, H Li, C Kontovas, CH Chang, Z Qu, Z Yang",
-    "year": "2026",
-    "total_citations": 23,
+    "journal": "Reliability Engineering & System Safety, 112200, 2026",
+    "year": 2026,
+    "total_citations": 25,
     "id": "FT7RajQAAAAJ:VRfTbSk87rEC",
     "annual_citations": [
       {
@@ -2025,17 +2086,19 @@
       },
       {
         "year": 2026,
-        "citations": 20
+        "citations": 19
       }
     ],
-    "collected_at": "2026-11-28T19:37:34.115Z"
+    "collected_at": "2026-12-29T21:03:21.889Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Reducing whale-ship collisions by better estimating damages to ships",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:8xutWZnSdmoC",
     "authors": "M Sèbe, CA Kontovas, L Pendleton",
-    "year": "2020",
-    "total_citations": 22,
+    "journal": "Science of The Total Environment 713, 136643, 2020",
+    "year": 2020,
+    "total_citations": 23,
     "id": "FT7RajQAAAAJ:8xutWZnSdmoC",
     "annual_citations": [
       {
@@ -2064,10 +2127,32 @@
       },
       {
         "year": 2026,
-        "citations": 1
+        "citations": 2
       }
     ],
-    "collected_at": "2026-11-28T19:37:44.690Z"
+    "collected_at": "2026-12-29T21:03:43.483Z",
+    "source": "scholar_histogram"
+  },
+  {
+    "title": "Technology evolution in maritime autonomous systems: A patent-based analysis",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:3_LpOwP6eMYC",
+    "authors": "M Belabyad, R Pyne, D Paraskevadakis, CH Chang, C Kontovas",
+    "journal": "Ocean & Coastal Management 267, 107744, 2025",
+    "year": 2025,
+    "total_citations": 20,
+    "id": "FT7RajQAAAAJ:3_LpOwP6eMYC",
+    "annual_citations": [
+      {
+        "year": 2025,
+        "citations": 1
+      },
+      {
+        "year": 2026,
+        "citations": 18
+      }
+    ],
+    "collected_at": "2026-12-29T21:04:24.014Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Evaluating the social acceptance of autonomous ferries: An observation from passengers’ boarding willingness",
@@ -2087,25 +2172,6 @@
       }
     ],
     "collected_at": "2026-11-28T19:37:55.829Z"
-  },
-  {
-    "title": "Technology evolution in maritime autonomous systems: A patent-based analysis",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:3_LpOwP6eMYC",
-    "authors": "M Belabyad, R Pyne, D Paraskevadakis, CH Chang, C Kontovas",
-    "year": "2025",
-    "total_citations": 19,
-    "id": "FT7RajQAAAAJ:3_LpOwP6eMYC",
-    "annual_citations": [
-      {
-        "year": 2025,
-        "citations": 1
-      },
-      {
-        "year": 2026,
-        "citations": 18
-      }
-    ],
-    "collected_at": "2026-11-28T19:38:06.781Z"
   },
   {
     "title": "The economics of ships",
@@ -2257,6 +2323,39 @@
     "collected_at": "2026-11-28T19:38:39.762Z"
   },
   {
+    "title": "Cost-effectiveness of measures to reduce ship strikes: A case study on protecting the Mediterranean fin whale",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:t-hv7AR41mYC",
+    "authors": "M Sèbe, CA Kontovas, L Pendleton, S Gourguet",
+    "journal": "Science of the Total Environment 827, 154236, 2022",
+    "year": 2022,
+    "total_citations": 12,
+    "id": "FT7RajQAAAAJ:t-hv7AR41mYC",
+    "annual_citations": [
+      {
+        "year": 2022,
+        "citations": 1
+      },
+      {
+        "year": 2023,
+        "citations": 3
+      },
+      {
+        "year": 2024,
+        "citations": 1
+      },
+      {
+        "year": 2025,
+        "citations": 5
+      },
+      {
+        "year": 2026,
+        "citations": 1
+      }
+    ],
+    "collected_at": "2026-12-29T21:06:13.610Z",
+    "source": "scholar_histogram"
+  },
+  {
     "title": "The liner shipping routing and scheduling problem under environmental considerations: The case of emissions control areas",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:umqufdRvDiIC",
     "authors": "P Dithmer, L Reinhardt, CA Kontovas",
@@ -2335,35 +2434,21 @@
     "collected_at": "2026-11-28T19:39:00.234Z"
   },
   {
-    "title": "Cost-effectiveness of measures to reduce ship strikes: A case study on protecting the Mediterranean fin whale",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:t-hv7AR41mYC",
-    "authors": "M Sèbe, CA Kontovas, L Pendleton, S Gourguet",
-    "year": "2022",
+    "title": "Dynamic risk modelling of maritime accidents based on HFACS-PV and Bayesian Networks",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:I858iXPj1OkC",
+    "authors": "S Loughney, S Yildiz, Ö Uğurlu, C Kontovas, J Wang",
+    "journal": "Ocean Engineering 355, 125099, 2026",
+    "year": 2026,
     "total_citations": 11,
-    "id": "FT7RajQAAAAJ:t-hv7AR41mYC",
+    "id": "FT7RajQAAAAJ:I858iXPj1OkC",
     "annual_citations": [
       {
-        "year": 2022,
-        "citations": 1
-      },
-      {
-        "year": 2023,
-        "citations": 3
-      },
-      {
-        "year": 2024,
-        "citations": 1
-      },
-      {
-        "year": 2025,
-        "citations": 5
-      },
-      {
         "year": 2026,
-        "citations": 1
+        "citations": 10
       }
     ],
-    "collected_at": "2026-11-28T19:39:10.475Z"
+    "collected_at": "2026-12-29T21:08:08.583Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Risk based rulemaking and design: Proceed with caution",
@@ -2401,19 +2486,38 @@
     "collected_at": "2026-11-28T19:39:20.697Z"
   },
   {
-    "title": "Dynamic risk modelling of maritime accidents based on HFACS-PV and Bayesian Networks",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:I858iXPj1OkC",
-    "authors": "S Loughney, S Yildiz, Ö Uğurlu, C Kontovas, J Wang",
-    "year": "2026",
-    "total_citations": 8,
-    "id": "FT7RajQAAAAJ:I858iXPj1OkC",
+    "title": "A Risk-Based simulation approach to assessing seaport resilience against cyclone hazards",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:kUhpeDhEZMUC",
+    "authors": "M Mohsendokht, A Mokhtari-Moghadam, H Li, C Kontovas, CH Chang, ...",
+    "journal": "Transportation Research Part D: Transport and Environment 154, 105291, 2026",
+    "year": 2026,
+    "total_citations": 10,
+    "id": "FT7RajQAAAAJ:kUhpeDhEZMUC",
     "annual_citations": [
       {
         "year": 2026,
-        "citations": 8
+        "citations": 6
       }
     ],
-    "collected_at": "2026-11-28T19:40:04.759Z"
+    "collected_at": "2026-12-29T21:08:39.008Z",
+    "source": "scholar_histogram"
+  },
+  {
+    "title": "Building cyber-resilience in maritime transport: A stakeholders’ perspective on mitigation measures",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:ifOnle78iJkC",
+    "authors": "C Park, C Kontovas, Z Yang, CH Chang",
+    "journal": "Journal of International Maritime Safety, Environmental Affairs, and …, 2025",
+    "year": 2025,
+    "total_citations": 9,
+    "id": "FT7RajQAAAAJ:ifOnle78iJkC",
+    "annual_citations": [
+      {
+        "year": 2026,
+        "citations": 9
+      }
+    ],
+    "collected_at": "2026-12-29T21:11:14.383Z",
+    "source": "scholar_histogram"
   },
   {
     "title": "Managing ship’s ballast water: A feasibility assessment of mobile port-based treatment",
@@ -2443,46 +2547,12 @@
     "collected_at": "2026-11-28T19:40:25.155Z"
   },
   {
-    "title": "A Risk-Based simulation approach to assessing seaport resilience against cyclone hazards",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:kUhpeDhEZMUC",
-    "authors": "M Mohsendokht, A Mokhtari-Moghadam, H Li, C Kontovas, CH Chang, ...",
-    "journal": "Transportation Research Part D: Transport and Environment 154, 105291, 2026",
-    "year": 2026,
-    "total_citations": 6,
-    "id": "FT7RajQAAAAJ:kUhpeDhEZMUC",
-    "annual_citations": [
-      {
-        "year": 2026,
-        "citations": 3
-      }
-    ],
-    "collected_at": "2026-11-28T19:42:06.907Z",
-    "source": "scholar_histogram"
-  },
-  {
-    "title": "Building cyber-resilience in maritime transport: A stakeholders’ perspective on mitigation measures",
-    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:ifOnle78iJkC",
-    "authors": "C Park, C Kontovas, Z Yang, CH Chang",
-    "journal": "Journal of International Maritime Safety, Environmental Affairs, and …, 2025",
-    "year": 2025,
-    "total_citations": 6,
-    "id": "FT7RajQAAAAJ:ifOnle78iJkC",
-    "annual_citations": [
-      {
-        "year": 2026,
-        "citations": 6
-      }
-    ],
-    "collected_at": "2026-11-28T19:42:17.144Z",
-    "source": "scholar_histogram"
-  },
-  {
     "title": "Sustainable Measures in Green Maritime Transport: A State-of-the-Art Analysis",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:ukw-9cB-YDkC",
     "authors": "W Ryu, CH Chang, Z Yang, C Kontovas",
     "journal": "Sustainability 18 (18), 9560-9560, 2026",
     "year": 2026,
-    "total_citations": 1,
+    "total_citations": 2,
     "id": "FT7RajQAAAAJ:ukw-9cB-YDkC",
     "annual_citations": [
       {
@@ -2490,7 +2560,7 @@
         "citations": 1
       }
     ],
-    "collected_at": "2026-11-28T19:42:27.351Z",
+    "collected_at": "2026-12-29T21:11:24.598Z",
     "source": "scholar_histogram"
   },
   {
@@ -2545,6 +2615,40 @@
     "source": "scholar_histogram"
   },
   {
+    "title": "Energy transition and emission reduction measures for sustainable maritime transport: A systematic literature review",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:lK9BDNCuzFgC",
+    "authors": "W Ryu, C Kontovas, Z Yang, CH Chang",
+    "journal": "Renewable and Sustainable Energy Reviews 247, 117754, 2027",
+    "year": 2027,
+    "total_citations": 0,
+    "id": "FT7RajQAAAAJ:lK9BDNCuzFgC",
+    "annual_citations": [
+      {
+        "year": 2026,
+        "citations": 0
+      }
+    ],
+    "collected_at": "2026-12-29T21:11:34.649Z",
+    "source": "profile_zero_citations"
+  },
+  {
+    "title": "Barriers to Decarbonisation Investment in Maritime SMEs: Evidence from an International Survey",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:oursBaop5wYC",
+    "authors": "CH Chang, W Ryu, C Kontovas, Z Yang",
+    "journal": "Journal of Maritime Transportation and Innovation 1 (1), 2026",
+    "year": 2026,
+    "total_citations": 0,
+    "id": "FT7RajQAAAAJ:oursBaop5wYC",
+    "annual_citations": [
+      {
+        "year": 2026,
+        "citations": 0
+      }
+    ],
+    "collected_at": "2026-12-29T21:11:34.650Z",
+    "source": "profile_zero_citations"
+  },
+  {
     "title": "Multi-perspective interpretable prediction of ship fuel consumption: A robust framework supporting maritime decarbonisation",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=FT7RajQAAAAJ&cstart=20&pagesize=80&citation_for_view=FT7RajQAAAAJ:0ngZmJvimKcC",
     "authors": "Z Liu, X Wang, W Liu, W Cao, E Krmac, C Kontovas",
@@ -2558,7 +2662,7 @@
         "citations": 0
       }
     ],
-    "collected_at": "2026-11-28T19:43:08.346Z",
+    "collected_at": "2026-12-29T21:11:34.650Z",
     "source": "profile_zero_citations"
   },
   {
@@ -2575,7 +2679,7 @@
         "citations": 0
       }
     ],
-    "collected_at": "2026-11-28T19:43:08.347Z",
+    "collected_at": "2026-12-29T21:11:34.651Z",
     "source": "profile_zero_citations"
   },
   {
@@ -2592,7 +2696,7 @@
         "citations": 0
       }
     ],
-    "collected_at": "2026-11-28T19:43:08.347Z",
+    "collected_at": "2026-12-29T21:11:34.651Z",
     "source": "profile_zero_citations"
   },
   {
@@ -2613,7 +2717,7 @@
         "citations": 0
       }
     ],
-    "collected_at": "2026-11-28T19:43:08.348Z",
+    "collected_at": "2026-12-29T21:11:34.652Z",
     "source": "profile_zero_citations"
   },
   {
@@ -2638,7 +2742,7 @@
         "citations": 0
       }
     ],
-    "collected_at": "2026-11-28T19:43:08.349Z",
+    "collected_at": "2026-12-29T21:11:34.653Z",
     "source": "profile_zero_citations"
   },
   {
@@ -2667,7 +2771,7 @@
         "citations": 0
       }
     ],
-    "collected_at": "2026-11-28T19:43:08.349Z",
+    "collected_at": "2026-12-29T21:11:34.653Z",
     "source": "profile_zero_citations"
   },
   {
@@ -2700,7 +2804,7 @@
         "citations": 0
       }
     ],
-    "collected_at": "2026-11-28T19:43:08.350Z",
+    "collected_at": "2026-12-29T21:11:34.653Z",
     "source": "profile_zero_citations"
   },
   {
@@ -2733,7 +2837,7 @@
         "citations": 0
       }
     ],
-    "collected_at": "2026-11-28T19:43:08.350Z",
+    "collected_at": "2026-12-29T21:11:34.653Z",
     "source": "profile_zero_citations"
   }
 ]
